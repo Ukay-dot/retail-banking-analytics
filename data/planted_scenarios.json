@@ -1,0 +1,25 @@
+{
+  "note": "Behaviours deliberately built into the synthetic data.",
+  "scenarios": [
+    {
+      "id": "channel_migration",
+      "description": "Transfers and bill payments shift from branch to mobile/internet every month; younger customers start more digital and move faster."
+    },
+    {
+      "id": "gradual_lapse",
+      "description": "About 10% of customers start drifting away between June and November: activity falls by more than half each month, salary credits stop, and the first drift month brings one large transfer out."
+    },
+    {
+      "id": "irregular_users",
+      "description": "About 6% of customers transact rarely and unevenly without leaving, so they look quiet to a recency-based segmentation."
+    },
+    {
+      "id": "new_customers",
+      "description": "40 customers join each month from February."
+    },
+    {
+      "id": "december_uplift",
+      "description": "Customers transact about 12% more in December."
+    }
+  ]
+}
