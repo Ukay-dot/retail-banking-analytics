@@ -1,0 +1,10 @@
+# Generated data: rebuild with `python generator/generate_data.py`.
+# The list of planted scenarios is kept so readers can see it without running anything.
+data/*
+!data/planted_scenarios.json
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
